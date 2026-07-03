@@ -55,6 +55,7 @@ def compile(
         ("89", "89"),
         ("90", "90"),
         ("100", "100"),
+        ("120", "120"),  # sm_120 (NVIDIA Blackwell / RTX PRO 6000) — IPI Blackwell port
     ]
     gencode_flags = []
     for compute, sm in _wanted:
